@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "siteTitle": "Adria Verde | Boutique Hotels on the Adriatic",
+    "siteDescription": "Five boutique hotels on the Croatian coast and in Lika: Rovinj, Opatija, Plitvice, Hvar and Dubrovnik. Seasonal food, spa rituals and places to escape to."
+  },
+  "common": {
+    "brand": "Adria Verde",
+    "skip": "Skip to content",
+    "bookNow": "Book now",
+    "makeBooking": "Make a booking",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "discover": "Discover",
+    "back": "Back",
+    "previous": "Previous",
+    "next": "Next",
+    "close": "Close",
+    "menu": "Menu",
+    "from": "from",
+    "perNight": "per night",
+    "sqm": "m²",
+    "guests": "{count, plural, one {# guest} other {# guests}}",
+    "rooms": "{count, plural, one {# room} other {# rooms}}",
+    "minutes": "{count} min read",
+    "send": "Send",
+    "sending": "Sending…",
+    "language": "Language",
+    "required": "Required",
+    "invalidEmail": "Please enter a valid email address",
+    "formError": "Something went wrong. Please try again or give us a call.",
+    "slide": "Slide {n}",
+    "openImage": "Open photo {n}"
+  },
+  "nav": {
+    "hotels": "Hotels",
+    "about": "About",
+    "experiences": "Experiences",
+    "conferences": "Conferences",
+    "celebrate": "Celebrate",
+    "dining": "Dining",
+    "shop": "Shop",
+    "contact": "Contact",
+    "booking": "Booking",
+    "gallery": "Gallery",
+    "journal": "Journal",
+    "careers": "Careers",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "faq": "FAQ",
+    "allHotels": "All hotels",
+    "allExperiences": "All experiences",
+    "weddings": "Weddings",
+    "private": "Private parties",
+    "birthdays": "Birthdays & anniversaries"
+  },
+  "footer": {
+    "address": "Obala Vladimira Nazora 12, 52210 Rovinj, Croatia",
+    "stay": "Stay in the now",
+    "subscribe": "Subscribe now",
+    "newsletterLabel": "Newsletter email",
+    "newsletterPlaceholder": "Your email",
+    "newsletterThanks": "Thank you! Our first letter is on its way soon.",
+    "rights": "© 2026 Adria Verde Ltd. All rights reserved.",
+    "credit": "Photography: Unsplash"
+  },
+  "regions": {
+    "all": "All regions",
+    "istria": "Istria",
+    "kvarner": "Kvarner",
+    "lika": "Lika",
+    "dalmatia": "Dalmatia"
+  },
+  "amenities": {
+    "pool": "Pool",
+    "spa": "Spa",
+    "restaurant": "Restaurant",
+    "beach": "Beach",
+    "wifi": "Wi-Fi",
+    "parking": "Parking",
+    "gym": "Gym",
+    "bike": "Bicycles",
+    "pets": "Pets welcome",
+    "boat": "Private boat"
+  },
+  "categories": {
+    "wine": "Wine",
+    "spa": "Spa products",
+    "voucher": "Gift vouchers"
+  },
+  "bookingBar": {
+    "label": "Quick availability check",
+    "property": "Property",
+    "selectHotel": "Select hotel",
+    "checkIn": "Check in",
+    "checkOut": "Check out",
+    "guests": "Guests",
+    "adults": "{count, plural, one {# adult} other {# adults}}",
+    "submit": "Check availability"
+  },
+  "home": {
+    "heroTitle": "Boutique Hotels on the Adriatic",
+    "heroSubtitle": "Curated places on the most beautiful corners of the Croatian coast.",
+    "quoteAuthor": "Seneca",
+    "quote": "Travel and change of place impart new vigour to the mind.",
+    "aboutLabel": "About us",
+    "aboutTitle": "About the Adria Verde Group",
+    "aboutP1": "Our award-winning boutique hotels are as individual as you are. We understand that you travel for unique, tailor-made experiences, so when you stay with us it is hard not to feel special.",
+    "aboutP2": "Genuine service, relaxed professionalism, timeless design and settings by the sea or deep in the forest, with food and wine you will be sorry to leave. We get the little things right because we know your time is the ultimate luxury.",
+    "locationsLabel": "Hotels",
+    "locationsTitle": "Explore our locations",
+    "productLabel": "Shop",
+    "productTitle": "Our products",
+    "socialLabel": "Social media",
+    "socialTitle": "Creating memories in curated places",
+    "instagram": "@adriaverde",
+    "experienceCta": {
+      "food-wine": "Dine with us",
+      "spa": "Book a treatment",
+      "escape": "Plan an outing"
+    }
+  },
+  "contactBlock": {
+    "label": "Contact us",
+    "title": "Assistance tailored to you",
+    "text": "Need to know more? We're here to help. Leave your details below and one of our team will be in touch within 24 hours.",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "date": "Date",
+    "department": "Select a department",
+    "departments": {
+      "reservations": "Reservations",
+      "events": "Events & weddings",
+      "spa": "Spa",
+      "shop": "Shop",
+      "press": "Press",
+      "other": "Other"
+    },
+    "hotel": "Select a hotel",
+    "message": "Tell us how we can help",
+    "submit": "Send it our way",
+    "success": "Thank you, {name}! Your message has arrived. We'll be in touch soon."
+  },
+  "about": {
+    "metaTitle": "About",
+    "label": "Our story",
+    "title": "Five houses, one idea: the Adriatic, slowly",
+    "intro": "Adria Verde began in 2009, when we bought a crumbling villa in Rovinj and decided to restore it without hurrying. Today we have five hotels, but we still work the same way: few rooms, lots of care, and everything local that can be local.",
+    "timelineLabel": "Through the years",
+    "timelineTitle": "From one villa to five houses",
+    "timeline": [
+      { "year": "2009", "title": "Villa Mulini", "text": "We buy a 1911 villa in Rovinj and spend three years restoring it with local craftsmen." },
+      { "year": "2014", "title": "Kvarner Palace", "text": "We rescue an 1896 palace in Opatija and open the first AV Spa in its winter garden." },
+      { "year": "2018", "title": "Lodge Korana", "text": "We build a zero-emission timber lodge in the forest near Plitvice, with its own spring." },
+      { "year": "2021", "title": "Palmižana Retreat", "text": "On Hvar we open pavilions around a pool and replant the lavender fields of Velo Grablje." },
+      { "year": "2024", "title": "Ploče Residence", "text": "In Dubrovnik we open our smallest and most sought-after house: 19 rooms facing the city walls." }
+    ],
+    "stats": [
+      { "value": "5", "label": "hotels on the coast and in Lika" },
+      { "value": "135", "label": "rooms and suites" },
+      { "value": "82%", "label": "of produce from within 50 km" },
+      { "value": "4.9", "label": "average guest rating" }
+    ],
+    "valuesLabel": "Values",
+    "valuesTitle": "What matters to us",
+    "values": [
+      { "title": "Local", "text": "We buy from neighbouring fishermen, winemakers and craftspeople, and hire people who live here all year." },
+      { "title": "Slow", "text": "We don't rush our guests, or our restorations. Quality takes time, and rest takes even more." },
+      { "title": "Responsible", "text": "Solar power at every hotel, no single-use plastic, rainwater for the gardens." }
+    ],
+    "teamLabel": "People",
+    "teamTitle": "Hosts who know their corner of the coast",
+    "teamText": "More than 300 people work at Adria Verde hotels, most of them from the towns the hotels are in. They are the reason guests come back."
+  },
+  "hotels": {
+    "metaTitle": "Hotels",
+    "label": "Our hotels",
+    "title": "Five houses from Istria to Dubrovnik",
+    "intro": "Each hotel has its own story, its own restaurant and its own rhythm. What they share: few rooms, plenty of space and hosts who know their region.",
+    "filter": "Filter by region",
+    "mapLabel": "Map",
+    "mapTitle": "From Istria to the south",
+    "count": "{count, plural, one {# hotel} other {# hotels}}",
+    "keys": "{count} rooms"
+  },
+  "hotel": {
+    "overview": "About the hotel",
+    "rooms": "Rooms & suites",
+    "amenities": "Amenities",
+    "contact": "Contact",
+    "otherHotels": "Other hotels",
+    "bookThis": "Book your stay",
+    "bookText": "Best rate guaranteed when you book direct, with free cancellation up to 7 days before arrival.",
+    "selectRoom": "Enquire about this room",
+    "gallery": "Gallery"
+  },
+  "experiences": {
+    "metaTitle": "Experiences",
+    "label": "Experiences",
+    "title": "Food, quiet and places that are hard to reach",
+    "intro": "Three ways to get to know the Adriatic beyond the beach. Every experience can be booked at any of our hotels.",
+    "includes": "What's included",
+    "packages": "Packages",
+    "perPerson": "per person",
+    "book": "Send an enquiry",
+    "more": "More experiences"
+  },
+  "conferences": {
+    "metaTitle": "Conferences",
+    "label": "Conferences & meetings",
+    "title": "Meetings worth travelling for",
+    "intro": "From a twelve-person board meeting to a congress for 280. Rooms with daylight, good coffee and something to do after the agenda.",
+    "stats": [
+      { "value": "5", "label": "meeting rooms" },
+      { "value": "280", "label": "seats in the largest hall" },
+      { "value": "135", "label": "rooms for delegates" }
+    ],
+    "hallsLabel": "Venues",
+    "hallsTitle": "Spaces and capacities",
+    "hall": "Room",
+    "hotel": "Hotel",
+    "area": "Area",
+    "theatre": "Theatre",
+    "banquet": "Banquet",
+    "classroom": "Classroom",
+    "daylight": "Daylight",
+    "yes": "Yes",
+    "no": "No",
+    "equipmentLabel": "Equipment",
+    "equipmentTitle": "Everything you need, at no extra charge",
+    "equipment": ["4K projector and LED wall", "PA system and wireless mics", "Hybrid streaming and recording", "1 Gb/s Wi-Fi", "Coffee breaks with local pastries", "On-site events team"],
+    "formLabel": "Enquiry",
+    "formTitle": "Request a proposal",
+    "formText": "Tell us how many of you are coming and when. We'll send a proposal within two working days.",
+    "company": "Company",
+    "attendees": "Number of attendees",
+    "dates": "Preferred dates",
+    "submit": "Request proposal"
+  },
+  "celebrate": {
+    "metaTitle": "Celebrate",
+    "label": "Celebrate",
+    "title": "Days you'll remember",
+    "intro": "A wedding under the pines, a birthday on a boat, dinner for seventy in the winter garden. We take care of the details; you take care of your guests.",
+    "tabs": {
+      "weddings": {
+        "title": "Weddings",
+        "text": "A ceremony in the olive garden in Rovinj or on a terrace above Dubrovnik's walls. We arrange everything, from the registrar and flowers to music and rooms for your guests.",
+        "points": ["Up to 200 guests", "Dedicated wedding coordinator", "Menu and wine tasting", "Room rates for your guests"]
+      },
+      "private": {
+        "title": "Private parties",
+        "text": "Family gatherings, engagements or dinner for your closest friends. Hire the whole hotel or just the restaurant.",
+        "points": ["Exclusive hotel hire", "Bespoke menus", "Live music", "Boat trips for guests"]
+      },
+      "birthdays": {
+        "title": "Birthdays & anniversaries",
+        "text": "A surprise in the room, a cake from our pastry chef and dinner wherever you like, even on the beach.",
+        "points": ["Cake and sparkling wine in the room", "Private dinner on the beach", "Photographer on request", "Spa time for the guest of honour"]
+      }
+    },
+    "galleryLabel": "Inspiration",
+    "galleryTitle": "From our celebrations",
+    "quotesLabel": "Kind words",
+    "quotes": [
+      { "text": "Everything was exactly as we imagined, only more beautiful. Our guests still talk about the dinner on the terrace.", "author": "Ana & Marko, wedding in Dubrovnik" },
+      { "text": "Mum's seventieth at Lodge Korana was perfect. The whole family in one place, in the forest.", "author": "Ivana K., Zagreb" }
+    ],
+    "cta": "Plan your celebration"
+  },
+  "dining": {
+    "metaTitle": "Dining",
+    "label": "Dining",
+    "title": "Five restaurants, one coastline",
+    "intro": "Each of our restaurants cooks the food of its region: Istrian, Kvarner, Lika and Dalmatian. Produce comes from our neighbours, and the wine lists are almost entirely Croatian.",
+    "restaurantsLabel": "Restaurants",
+    "restaurantsTitle": "Where to eat",
+    "menuLabel": "From the menu",
+    "menuTitle": "Dishes that return every season",
+    "menuNote": "Menus change with the seasons. Prices are indicative.",
+    "reserve": "Book a table"
+  },
+  "shop": {
+    "metaTitle": "Shop",
+    "label": "Shop",
+    "title": "Take the Adriatic home",
+    "intro": "Wines from our cellars, oils and skincare from our spas, and gift vouchers for stays and dinners. We ship throughout the European Union.",
+    "all": "All",
+    "inquire": "Order by enquiry",
+    "qty": "Quantity",
+    "details": "Details",
+    "related": "You may also like",
+    "shipping": "Delivery in 2–4 working days within Croatia. Payment by bank transfer.",
+    "addToInquiry": "Send an order enquiry"
+  },
+  "contactPage": {
+    "metaTitle": "Contact",
+    "label": "Contact",
+    "title": "We're here for you",
+    "intro": "Write to us or call the hotel directly. We reply every day from 8am to 10pm.",
+    "hotelsTitle": "Hotel contacts",
+    "faqLabel": "FAQ",
+    "faqTitle": "Answers to common questions",
+    "faq": [
+      { "q": "What are check-in and check-out times?", "a": "Check-in is from 3pm and check-out is by 11am. We're happy to arrange late check-out if the room isn't booked." },
+      { "q": "Do you accept pets?", "a": "Yes, at Villa Mulini and Lodge Korana. Let us know in advance and we'll prepare a bed and bowls, for €25 per night." },
+      { "q": "Do you arrange airport transfers?", "a": "Yes, from Pula, Rijeka, Zagreb, Split and Dubrovnik. Send us your flight number and a driver will meet you in arrivals." },
+      { "q": "What is the cancellation policy?", "a": "Direct bookings can be cancelled free of charge up to 7 days before arrival. After that, the first night is charged." },
+      { "q": "Are the hotels open all year?", "a": "Kvarner Palace, Lodge Korana and Ploče Residence are open all year. Villa Mulini and Palmižana Retreat open from March to November." }
+    ]
+  },
+  "booking": {
+    "metaTitle": "Booking",
+    "label": "Booking",
+    "title": "Book your stay",
+    "intro": "Three short steps. This is a booking enquiry: we email a confirmation and offer within a few hours, with no payment upfront.",
+    "steps": ["Hotel & dates", "Room & guests", "Your details"],
+    "step": "Step {n} of 3",
+    "room": "Room type",
+    "anyRoom": "Any room",
+    "adults": "Adults",
+    "children": "Children",
+    "requests": "Special requests",
+    "requestsPlaceholder": "Arriving late, celebrating an anniversary, need a cot…",
+    "summary": "Summary",
+    "nights": "{count, plural, one {# night} other {# nights}}",
+    "estimate": "Estimated price",
+    "estimateNote": "We confirm the final price in our offer.",
+    "notSelected": "Not selected",
+    "continue": "Continue",
+    "submit": "Send enquiry",
+    "success": "Enquiry sent. Thank you, {name}! We'll send our offer to {email}.",
+    "again": "New enquiry",
+    "dateError": "Check-out must be after check-in"
+  },
+  "gallery": {
+    "metaTitle": "Gallery",
+    "label": "Gallery",
+    "title": "Moments from our places",
+    "intro": "Pools, terraces, forests and tables full of food. Click a photo to see it larger.",
+    "all": "All"
+  },
+  "journal": {
+    "metaTitle": "Journal",
+    "label": "Journal",
+    "title": "Stories from the coast",
+    "intro": "Guides, people and produce from the regions our hotels call home.",
+    "featured": "Featured",
+    "read": "Read",
+    "more": "More stories"
+  },
+  "careers": {
+    "metaTitle": "Careers",
+    "label": "Careers",
+    "title": "Work with us on the Adriatic",
+    "intro": "We're looking for people who love guests, their region and a job well done. We offer housing for seasonal staff, training and above-average pay.",
+    "perksLabel": "Perks",
+    "perks": [
+      { "title": "Housing & meals", "text": "For all seasonal staff, close to the hotel." },
+      { "title": "Training", "text": "Language courses, sommelier and spa programmes." },
+      { "title": "Stay with us", "text": "Two free nights a year at any of our hotels." },
+      { "title": "All year round", "text": "Winter work at the hotels that stay open." }
+    ],
+    "openLabel": "Open positions",
+    "openTitle": "We're currently hiring",
+    "apply": "Apply",
+    "openApplication": "Don't see your role? Send an open application to careers@adriaverde.example."
+  },
+  "legal": {
+    "updated": "Last updated: 1 November 2026",
+    "contents": "Contents",
+    "terms": {
+      "metaTitle": "Terms & Conditions",
+      "title": "Terms & Conditions",
+      "sections": [
+        { "id": "general", "title": "General", "text": "These terms apply to the use of the Adria Verde website and to enquiries sent through it. By using the site you accept these terms." },
+        { "id": "bookings", "title": "Bookings", "text": "An enquiry sent through the website is not a confirmed booking. A booking is confirmed when you receive our written confirmation with a booking number." },
+        { "id": "cancellation", "title": "Cancellation", "text": "Direct bookings can be cancelled free of charge up to 7 days before arrival. Later cancellations are charged the first night of the stay." },
+        { "id": "prices", "title": "Prices", "text": "All prices are in euros and include VAT. Tourist tax is charged separately in line with local regulations." },
+        { "id": "liability", "title": "Liability", "text": "We work to keep all information on the site accurate and up to date, but cannot be held responsible for typographical errors or temporary changes to our offer." }
+      ]
+    },
+    "privacy": {
+      "metaTitle": "Privacy Policy",
+      "title": "Privacy Policy",
+      "sections": [
+        { "id": "controller", "title": "Data controller", "text": "The controller of personal data is Adria Verde Ltd., Obala Vladimira Nazora 12, 52210 Rovinj, Croatia. Contact: privacy@adriaverde.example." },
+        { "id": "data", "title": "What we collect", "text": "We only collect the data you send us through our forms: name, email, phone number, dates of stay and your message." },
+        { "id": "purpose", "title": "Why we use it", "text": "We use your data only to answer your enquiry and prepare an offer or booking. We send the newsletter only with your consent." },
+        { "id": "retention", "title": "How long we keep it", "text": "We keep enquiries for up to 24 months. Booking records are kept for as long as tax and tourism regulations require." },
+        { "id": "rights", "title": "Your rights", "text": "You have the right to access, correct, delete and port your data, and to lodge a complaint with the Croatian Personal Data Protection Agency (AZOP)." }
+      ]
+    }
+  },
+  "notFound": {
+    "title": "This page has sailed away",
+    "text": "We couldn't find the page you were looking for. Perhaps one of these instead:",
+    "home": "Back home"
+  }
+}

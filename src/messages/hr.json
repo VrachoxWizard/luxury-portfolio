@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "siteTitle": "Adria Verde | Butik hoteli na Jadranu",
+    "siteDescription": "Pet butik hotela na hrvatskoj obali i u Lici: Rovinj, Opatija, Plitvice, Hvar i Dubrovnik. Sezonska kuhinja, spa rituali i mjesta za bijeg."
+  },
+  "common": {
+    "brand": "Adria Verde",
+    "skip": "Preskoči na sadržaj",
+    "bookNow": "Rezerviraj",
+    "makeBooking": "Rezerviraj",
+    "readMore": "Saznaj više",
+    "viewAll": "Pogledaj sve",
+    "discover": "Otkrij",
+    "back": "Natrag",
+    "previous": "Prethodno",
+    "next": "Sljedeće",
+    "close": "Zatvori",
+    "menu": "Izbornik",
+    "from": "od",
+    "perNight": "po noći",
+    "sqm": "m²",
+    "guests": "{count, plural, one {# gost} few {# gosta} other {# gostiju}}",
+    "rooms": "{count, plural, one {# soba} few {# sobe} other {# soba}}",
+    "minutes": "{count} min čitanja",
+    "send": "Pošalji",
+    "sending": "Šaljem…",
+    "language": "Jezik",
+    "required": "Obavezno polje",
+    "invalidEmail": "Upišite ispravnu e-mail adresu",
+    "formError": "Nešto nije u redu. Pokušajte ponovno ili nas nazovite.",
+    "slide": "Slajd {n}",
+    "openImage": "Otvori fotografiju {n}"
+  },
+  "nav": {
+    "hotels": "Hoteli",
+    "about": "O nama",
+    "experiences": "Doživljaji",
+    "conferences": "Konferencije",
+    "celebrate": "Proslave",
+    "dining": "Gastronomija",
+    "shop": "Trgovina",
+    "contact": "Kontakt",
+    "booking": "Rezervacija",
+    "gallery": "Galerija",
+    "journal": "Magazin",
+    "careers": "Karijere",
+    "terms": "Uvjeti korištenja",
+    "privacy": "Privatnost",
+    "faq": "Česta pitanja",
+    "allHotels": "Svi hoteli",
+    "allExperiences": "Svi doživljaji",
+    "weddings": "Vjenčanja",
+    "private": "Privatne proslave",
+    "birthdays": "Rođendani i godišnjice"
+  },
+  "footer": {
+    "address": "Obala Vladimira Nazora 12, 52210 Rovinj",
+    "stay": "Ostanite u tijeku",
+    "subscribe": "Pretplati se",
+    "newsletterLabel": "E-mail za newsletter",
+    "newsletterPlaceholder": "Vaš e-mail",
+    "newsletterThanks": "Hvala! Javljamo se s prvim pismom.",
+    "rights": "© 2026 Adria Verde d.o.o. Sva prava pridržana.",
+    "credit": "Fotografije: Unsplash"
+  },
+  "regions": {
+    "all": "Sve regije",
+    "istria": "Istra",
+    "kvarner": "Kvarner",
+    "lika": "Lika",
+    "dalmatia": "Dalmacija"
+  },
+  "amenities": {
+    "pool": "Bazen",
+    "spa": "Spa centar",
+    "restaurant": "Restoran",
+    "beach": "Plaža",
+    "wifi": "Wi-Fi",
+    "parking": "Parking",
+    "gym": "Teretana",
+    "bike": "Bicikli",
+    "pets": "Kućni ljubimci",
+    "boat": "Privatni brod"
+  },
+  "categories": {
+    "wine": "Vino",
+    "spa": "Spa proizvodi",
+    "voucher": "Poklon bonovi"
+  },
+  "bookingBar": {
+    "label": "Brza provjera dostupnosti",
+    "property": "Hotel",
+    "selectHotel": "Odaberite hotel",
+    "checkIn": "Dolazak",
+    "checkOut": "Odlazak",
+    "guests": "Gosti",
+    "adults": "{count, plural, one {# odrasla osoba} few {# odrasle osobe} other {# odraslih osoba}}",
+    "submit": "Provjeri dostupnost"
+  },
+  "home": {
+    "heroTitle": "Butik hoteli na Jadranu",
+    "heroSubtitle": "Pažljivo odabrana mjesta na najljepšim kutovima hrvatske obale.",
+    "quoteAuthor": "Seneka",
+    "quote": "Putovanje i promjena mjesta daju duhu novu snagu.",
+    "aboutLabel": "O nama",
+    "aboutTitle": "Upoznajte Adria Verde",
+    "aboutP1": "Naši hoteli nagrađivani su butik hoteli, svaki drugačiji, kao što su različiti i naši gosti. Znamo da putujete zbog posebnih trenutaka po vašoj mjeri, zato se trudimo da se kod nas osjećate kao kod kuće, samo malo bolje.",
+    "aboutP2": "Iskrena usluga, opuštena profesionalnost, bezvremenski dizajn i mjesta uz more ili u šumi, uz hranu i vino s kojima se teško rastati. Pazimo na sitnice, jer znamo da je vaše vrijeme najveći luksuz.",
+    "locationsLabel": "Hoteli",
+    "locationsTitle": "Istražite naše lokacije",
+    "productLabel": "Trgovina",
+    "productTitle": "Naši proizvodi",
+    "socialLabel": "Društvene mreže",
+    "socialTitle": "Stvaramo uspomene na odabranim mjestima",
+    "instagram": "@adriaverde",
+    "experienceCta": {
+      "food-wine": "Rezerviraj stol",
+      "spa": "Rezerviraj tretman",
+      "escape": "Planiraj izlet"
+    }
+  },
+  "contactBlock": {
+    "label": "Kontakt",
+    "title": "Pomoć po vašoj mjeri",
+    "text": "Trebate više informacija? Rado ćemo pomoći. Ostavite nam svoje podatke i netko iz našeg tima javit će vam se unutar 24 sata.",
+    "name": "Ime i prezime",
+    "email": "E-mail adresa",
+    "phone": "Broj telefona",
+    "date": "Datum",
+    "department": "Odaberite odjel",
+    "departments": {
+      "reservations": "Rezervacije",
+      "events": "Događanja i vjenčanja",
+      "spa": "Spa",
+      "shop": "Trgovina",
+      "press": "Mediji",
+      "other": "Ostalo"
+    },
+    "hotel": "Odaberite hotel",
+    "message": "Kako vam možemo pomoći?",
+    "submit": "Pošaljite nam poruku",
+    "success": "Hvala, {name}! Poruka je stigla. Javit ćemo vam se uskoro."
+  },
+  "about": {
+    "metaTitle": "O nama",
+    "label": "Naša priča",
+    "title": "Pet kuća, jedna ideja: Jadran polako",
+    "intro": "Adria Verde je nastala 2009. godine, kad smo kupili oronulu vilu u Rovinju i odlučili je obnoviti bez žurbe. Danas imamo pet hotela, ali i dalje radimo na isti način: malo soba, puno pažnje, sve lokalno što god može biti lokalno.",
+    "timelineLabel": "Kroz godine",
+    "timelineTitle": "Od jedne vile do pet kuća",
+    "timeline": [
+      { "year": "2009", "title": "Villa Mulini", "text": "Kupujemo vilu iz 1911. u Rovinju i tri godine je obnavljamo s lokalnim majstorima." },
+      { "year": "2014", "title": "Kvarner Palace", "text": "Spašavamo palaču iz 1896. u Opatiji i u zimskoj bašti otvaramo prvi AV Spa." },
+      { "year": "2018", "title": "Lodge Korana", "text": "Gradimo drvenu kuću u šumi kod Plitvica, s nultom emisijom i vlastitim izvorom." },
+      { "year": "2021", "title": "Palmižana Retreat", "text": "Na Hvaru otvaramo paviljone oko bazena i obnavljamo polja lavande u Velom Grablju." },
+      { "year": "2024", "title": "Ploče Residence", "text": "U Dubrovniku otvaramo najmanju i najtraženiju kuću, s 19 soba i pogledom na zidine." }
+    ],
+    "stats": [
+      { "value": "5", "label": "hotela na obali i u Lici" },
+      { "value": "135", "label": "soba i apartmana" },
+      { "value": "82 %", "label": "namirnica iz kruga od 50 km" },
+      { "value": "4,9", "label": "prosječna ocjena gostiju" }
+    ],
+    "valuesLabel": "Vrijednosti",
+    "valuesTitle": "Što nam je važno",
+    "values": [
+      { "title": "Lokalno", "text": "Kupujemo od ribara, vinara i obrtnika iz susjedstva i zapošljavamo ljude koji tu žive cijele godine." },
+      { "title": "Polako", "text": "Ne žurimo s gostima, ni s obnovom. Kvaliteta traži vrijeme, a odmor još i više." },
+      { "title": "Odgovorno", "text": "Solarna energija u svim hotelima, bez jednokratne plastike, kišnica za vrtove." }
+    ],
+    "teamLabel": "Ljudi",
+    "teamTitle": "Domaćini koji znaju svoj kraj",
+    "teamText": "Više od 300 ljudi radi u Adria Verde hotelima, a većina je iz mjesta u kojima se hoteli nalaze. Oni su razlog zašto se gosti vraćaju."
+  },
+  "hotels": {
+    "metaTitle": "Hoteli",
+    "label": "Naši hoteli",
+    "title": "Pet kuća od Istre do Dubrovnika",
+    "intro": "Svaki hotel ima svoju priču, svoj restoran i svoj ritam. Zajedničko im je malo soba, puno prostora i domaćini koji znaju svoj kraj.",
+    "filter": "Filtriraj po regiji",
+    "mapLabel": "Karta",
+    "mapTitle": "Od Istre do juga",
+    "count": "{count, plural, one {# hotel} few {# hotela} other {# hotela}}",
+    "keys": "{count} soba"
+  },
+  "hotel": {
+    "overview": "O hotelu",
+    "rooms": "Sobe i apartmani",
+    "amenities": "Sadržaji",
+    "contact": "Kontakt",
+    "otherHotels": "Ostali hoteli",
+    "bookThis": "Rezervirajte boravak",
+    "bookText": "Najbolja cijena zajamčena kod izravne rezervacije, uz besplatno otkazivanje do 7 dana prije dolaska.",
+    "selectRoom": "Upit za sobu",
+    "gallery": "Galerija"
+  },
+  "experiences": {
+    "metaTitle": "Doživljaji",
+    "label": "Doživljaji",
+    "title": "Hrana, tišina i mjesta do kojih se teško dolazi",
+    "intro": "Tri načina da upoznate Jadran izvan plaže. Svaki doživljaj može se rezervirati u bilo kojem od naših hotela.",
+    "includes": "Što uključuje",
+    "packages": "Paketi",
+    "perPerson": "po osobi",
+    "book": "Pošalji upit",
+    "more": "Ostali doživljaji"
+  },
+  "conferences": {
+    "metaTitle": "Konferencije",
+    "label": "Konferencije i sastanci",
+    "title": "Sastanci za koje se isplati putovati",
+    "intro": "Od sastanka uprave za dvanaest ljudi do kongresa za 280 sudionika. Dvorane s danjim svjetlom, dobra kava i program za poslije radnog dijela.",
+    "stats": [
+      { "value": "5", "label": "dvorana" },
+      { "value": "280", "label": "mjesta, najveća dvorana" },
+      { "value": "135", "label": "soba za sudionike" }
+    ],
+    "hallsLabel": "Dvorane",
+    "hallsTitle": "Prostori i kapaciteti",
+    "hall": "Dvorana",
+    "hotel": "Hotel",
+    "area": "Površina",
+    "theatre": "Kino",
+    "banquet": "Banket",
+    "classroom": "Učionica",
+    "daylight": "Danje svjetlo",
+    "yes": "Da",
+    "no": "Ne",
+    "equipmentLabel": "Oprema",
+    "equipmentTitle": "Sve što treba, bez dodatne naplate",
+    "equipment": ["Projektor 4K i LED zid", "Ozvučenje i bežični mikrofoni", "Hibridni prijenos i snimanje", "Brzi Wi-Fi od 1 Gb/s", "Pauze za kavu s lokalnim slasticama", "Tim za događanja na licu mjesta"],
+    "formLabel": "Upit",
+    "formTitle": "Zatražite ponudu",
+    "formText": "Recite nam koliko vas dolazi i kad. Ponudu šaljemo u roku od dva radna dana.",
+    "company": "Tvrtka",
+    "attendees": "Broj sudionika",
+    "dates": "Željeni datumi",
+    "submit": "Zatraži ponudu"
+  },
+  "celebrate": {
+    "metaTitle": "Proslave",
+    "label": "Proslave",
+    "title": "Dani koje ćete pamtiti",
+    "intro": "Vjenčanje pod borovima, rođendan na brodu, večera za sedamdeset u zimskoj bašti. Mi brinemo o detaljima, vi o gostima.",
+    "tabs": {
+      "weddings": {
+        "title": "Vjenčanja",
+        "text": "Ceremonija u vrtu maslina u Rovinju ili na terasi iznad dubrovačkih zidina. Organiziramo sve: od matičara i cvijeća do glazbe i smještaja za goste.",
+        "points": ["Do 200 gostiju", "Vlastiti koordinator vjenčanja", "Degustacija menija i vina", "Popust za smještaj gostiju"]
+      },
+      "private": {
+        "title": "Privatne proslave",
+        "text": "Obiteljska okupljanja, zaruke ili večera za najbliže. Možete zakupiti cijeli hotel ili samo restoran.",
+        "points": ["Ekskluzivni najam hotela", "Meni po želji", "Glazba uživo", "Brodski izleti za goste"]
+      },
+      "birthdays": {
+        "title": "Rođendani i godišnjice",
+        "text": "Iznenađenje u sobi, torta od chefa slastičara i večera na mjestu koje sami odaberete, pa i na plaži.",
+        "points": ["Torta i pjenušac u sobi", "Privatna večera na plaži", "Fotograf na zahtjev", "Spa za slavljenika"]
+      }
+    },
+    "galleryLabel": "Inspiracija",
+    "galleryTitle": "Iz naših proslava",
+    "quotesLabel": "Dojmovi",
+    "quotes": [
+      { "text": "Sve je bilo točno onako kako smo zamislili, samo ljepše. Gosti i danas pričaju o večeri na terasi.", "author": "Ana i Marko, vjenčanje u Dubrovniku" },
+      { "text": "Mamin sedamdeseti rođendan u Lodge Korani bio je savršen. Cijela obitelj na jednom mjestu, u šumi.", "author": "Ivana K., Zagreb" }
+    ],
+    "cta": "Planirajte proslavu"
+  },
+  "dining": {
+    "metaTitle": "Gastronomija",
+    "label": "Gastronomija",
+    "title": "Pet restorana, jedna obala",
+    "intro": "Svaki naš restoran kuha kuhinju svog kraja: istarsku, kvarnersku, ličku i dalmatinsku. Namirnice dolaze od ljudi iz susjedstva, a vinske karte su gotovo isključivo hrvatske.",
+    "restaurantsLabel": "Restorani",
+    "restaurantsTitle": "Gdje jesti",
+    "menuLabel": "Iz jelovnika",
+    "menuTitle": "Jela koja se vraćaju svake sezone",
+    "menuNote": "Jelovnik se mijenja sezonski. Cijene su informativne.",
+    "reserve": "Rezerviraj stol"
+  },
+  "shop": {
+    "metaTitle": "Trgovina",
+    "label": "Trgovina",
+    "title": "Ponesite Jadran kući",
+    "intro": "Vina iz naših podruma, ulja i kozmetika iz spa centara te poklon bonovi za boravke i večere. Narudžbe šaljemo diljem Europske unije.",
+    "all": "Sve",
+    "inquire": "Naruči upitom",
+    "qty": "Količina",
+    "details": "Detalji",
+    "related": "Možda vam se svidi",
+    "shipping": "Dostava 2–4 radna dana unutar Hrvatske. Plaćanje po predračunu.",
+    "addToInquiry": "Pošalji upit za narudžbu"
+  },
+  "contactPage": {
+    "metaTitle": "Kontakt",
+    "label": "Kontakt",
+    "title": "Tu smo za vas",
+    "intro": "Pišite nam ili nazovite izravno hotel. Odgovaramo svaki dan od 8 do 22 sata.",
+    "hotelsTitle": "Kontakti hotela",
+    "faqLabel": "Česta pitanja",
+    "faqTitle": "Odgovori na najčešća pitanja",
+    "faq": [
+      { "q": "Kada je prijava i odjava?", "a": "Prijava je od 15 sati, a odjava do 11 sati. Kasnu odjavu rado omogućimo ako soba nije rezervirana." },
+      { "q": "Primate li kućne ljubimce?", "a": "Da, u Villi Mulini i Lodge Korani. Uz najavu pripremimo krevetić i zdjelice, uz doplatu od 25 € po noći." },
+      { "q": "Organizirate li prijevoz od zračne luke?", "a": "Da, iz Pule, Rijeke, Zagreba, Splita i Dubrovnika. Javite nam broj leta i vozač vas čeka u dolaznom terminalu." },
+      { "q": "Koji su uvjeti otkazivanja?", "a": "Kod izravne rezervacije otkazivanje je besplatno do 7 dana prije dolaska. Nakon toga naplaćujemo prvu noć." },
+      { "q": "Jesu li hoteli otvoreni cijele godine?", "a": "Kvarner Palace, Lodge Korana i Ploče Residence otvoreni su cijele godine. Villa Mulini i Palmižana Retreat rade od ožujka do studenoga." }
+    ]
+  },
+  "booking": {
+    "metaTitle": "Rezervacija",
+    "label": "Rezervacija",
+    "title": "Rezervirajte svoj boravak",
+    "intro": "Tri kratka koraka. Ovo je upit za rezervaciju: potvrdu i ponudu šaljemo e-mailom u roku od nekoliko sati, bez plaćanja unaprijed.",
+    "steps": ["Hotel i datumi", "Soba i gosti", "Vaši podaci"],
+    "step": "Korak {n} od 3",
+    "room": "Vrsta sobe",
+    "anyRoom": "Bilo koja soba",
+    "adults": "Odrasli",
+    "children": "Djeca",
+    "requests": "Posebne želje",
+    "requestsPlaceholder": "Dolazimo kasno, slavimo godišnjicu, trebamo dječji krevetić…",
+    "summary": "Sažetak",
+    "nights": "{count, plural, one {# noć} few {# noći} other {# noći}}",
+    "estimate": "Okvirna cijena",
+    "estimateNote": "Konačnu cijenu potvrđujemo u ponudi.",
+    "notSelected": "Nije odabrano",
+    "continue": "Nastavi",
+    "submit": "Pošalji upit",
+    "success": "Upit je poslan. Hvala, {name}! Ponudu šaljemo na {email}.",
+    "again": "Novi upit",
+    "dateError": "Datum odlaska mora biti nakon datuma dolaska"
+  },
+  "gallery": {
+    "metaTitle": "Galerija",
+    "label": "Galerija",
+    "title": "Trenuci s naših mjesta",
+    "intro": "Bazeni, terase, šume i stolovi puni hrane. Kliknite na fotografiju za veći prikaz.",
+    "all": "Sve"
+  },
+  "journal": {
+    "metaTitle": "Magazin",
+    "label": "Magazin",
+    "title": "Priče s obale",
+    "intro": "Vodiči, ljudi i namirnice iz krajeva u kojima su naši hoteli.",
+    "featured": "Izdvojeno",
+    "read": "Pročitaj",
+    "more": "Još priča"
+  },
+  "careers": {
+    "metaTitle": "Karijere",
+    "label": "Karijere",
+    "title": "Radite s nama na Jadranu",
+    "intro": "Tražimo ljude koji vole goste, svoj kraj i dobro obavljen posao. Nudimo smještaj sezoncima, edukacije i plaću iznad prosjeka struke.",
+    "perksLabel": "Pogodnosti",
+    "perks": [
+      { "title": "Smještaj i obroci", "text": "Za sve sezonske djelatnike, u blizini hotela." },
+      { "title": "Edukacije", "text": "Tečajevi jezika, sommelierski i spa programi." },
+      { "title": "Boravak kod nas", "text": "Dvije besplatne noći godišnje u bilo kojem hotelu." },
+      { "title": "Cijela godina", "text": "Mogućnost rada zimi u hotelima koji ne zatvaraju." }
+    ],
+    "openLabel": "Otvorene pozicije",
+    "openTitle": "Trenutno tražimo",
+    "apply": "Prijavi se",
+    "openApplication": "Ne vidite svoju poziciju? Pošaljite otvorenu prijavu na karijere@adriaverde.example."
+  },
+  "legal": {
+    "updated": "Zadnja izmjena: 1. studenoga 2026.",
+    "contents": "Sadržaj",
+    "terms": {
+      "metaTitle": "Uvjeti korištenja",
+      "title": "Uvjeti korištenja",
+      "sections": [
+        { "id": "opcenito", "title": "Općenito", "text": "Ovi uvjeti vrijede za korištenje web stranice Adria Verde i za upite poslane putem nje. Korištenjem stranice prihvaćate ove uvjete." },
+        { "id": "rezervacije", "title": "Rezervacije", "text": "Upit poslan putem stranice nije potvrđena rezervacija. Rezervacija je potvrđena kada od nas primite pisanu potvrdu s brojem rezervacije." },
+        { "id": "otkazivanje", "title": "Otkazivanje", "text": "Izravne rezervacije mogu se besplatno otkazati do 7 dana prije dolaska. Za kasnija otkazivanja naplaćujemo prvu noć boravka." },
+        { "id": "cijene", "title": "Cijene", "text": "Sve cijene iskazane su u eurima i uključuju PDV. Boravišna pristojba naplaćuje se zasebno, prema propisima lokalne zajednice." },
+        { "id": "odgovornost", "title": "Odgovornost", "text": "Trudimo se da su sve informacije na stranici točne i ažurne, ali ne odgovaramo za tiskarske pogreške i privremene promjene ponude." }
+      ]
+    },
+    "privacy": {
+      "metaTitle": "Pravila privatnosti",
+      "title": "Pravila privatnosti",
+      "sections": [
+        { "id": "voditelj", "title": "Voditelj obrade", "text": "Voditelj obrade osobnih podataka je Adria Verde d.o.o., Obala Vladimira Nazora 12, 52210 Rovinj. Kontakt: privatnost@adriaverde.example." },
+        { "id": "podaci", "title": "Koje podatke prikupljamo", "text": "Prikupljamo samo podatke koje nam sami pošaljete putem obrazaca: ime, e-mail, broj telefona, datume boravka i poruku." },
+        { "id": "svrha", "title": "Svrha obrade", "text": "Podatke koristimo isključivo kako bismo odgovorili na vaš upit i pripremili ponudu ili rezervaciju. Newsletter šaljemo samo uz vašu privolu." },
+        { "id": "cuvanje", "title": "Čuvanje podataka", "text": "Upite čuvamo najviše 24 mjeseca. Podatke o rezervacijama čuvamo onoliko koliko to propisuju porezni i turistički propisi." },
+        { "id": "prava", "title": "Vaša prava", "text": "Imate pravo na pristup, ispravak, brisanje i prenosivost podataka te pravo na prigovor Agenciji za zaštitu osobnih podataka (AZOP)." }
+      ]
+    }
+  },
+  "notFound": {
+    "title": "Ova stranica je otplovila",
+    "text": "Stranicu koju tražite nismo našli. Možda vas zanima nešto od ovoga:",
+    "home": "Na početnu"
+  }
+}
